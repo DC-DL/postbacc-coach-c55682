@@ -1,1 +1,1317 @@
-{"schemaVersion":"coach-state-v1","generatedAt":"2026-12-03T12:00:00+08:00","note":"這是測試用假快照，用來確認 ChatGPT 讀得到這個網址。驗證暗號：綠色長頸鹿 42。"}
+{
+ "schemaVersion": "coach-state-v2",
+ "generatedAt": "2026-12-07T04:40:48.327Z",
+ "generatedAtLocal": "2026-12-07 12:40（台灣時間）",
+ "staleAfterHours": 36,
+ "sourceVersions": {
+  "app": "V2.1",
+  "prompt": "v2-paper-3",
+  "kmap": "kmap-v2"
+ },
+ "dataUpdatedAt": "2026-12-05T11:42:11.675Z",
+ "readme": "後中醫備考的每日進度快照，由使用者每天收尾時手動發佈。counts 是全部資料的總數（knowledgeCards 清單最多列 300 張，以熟悉度弱、到期早的優先）。reviewStatus 含電腦與手機的複習結果。最終目標是完成考古題（第一輪 127 份，2027-02-26 截止），知識卡數量不能取代考卷份數。generatedAt 距今超過 36 小時就是過期資料，請先提醒使用者發佈，不要用舊資料排計劃。notAvailable 列出的項目沒有資料，不可當成 0 或已完成。",
+ "notAvailable": [
+  "每日讀書工時（V2 尚未記錄）",
+  "手機端複習結果（雲端同步未開啟，目前只有電腦上的結果）"
+ ],
+ "counts": {
+  "papersDone": 1,
+  "papersInProgress": 3,
+  "wrongQuestions": 17,
+  "knowledgeCards": 16,
+  "words": 0,
+  "articles": 0,
+  "reviewEvents": 0,
+  "scores": 0
+ },
+ "reviewStatus": {
+  "today": "2026-12-07",
+  "dueToday": 33,
+  "overdue": 33,
+  "reviewedToday": 0,
+  "familiarity": {
+   "弱": 0,
+   "中": 0,
+   "強": 0,
+   "未複習": 33
+  },
+  "totalReviewEvents": 0,
+  "fromPhone": 0,
+  "last14Days": [
+   {
+    "date": "2026-11-24",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-25",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-26",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-27",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-28",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-29",
+    "reviews": 0
+   },
+   {
+    "date": "2026-11-30",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-01",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-02",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-03",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-04",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-05",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-06",
+    "reviews": 0
+   },
+   {
+    "date": "2026-12-07",
+    "reviews": 0
+   }
+  ],
+  "bySubject": {
+   "chem": {
+    "name": "化學",
+    "items": 0,
+    "due": 0,
+    "weak": 0,
+    "strong": 0
+   },
+   "english": {
+    "name": "英文",
+    "items": 0,
+    "due": 0,
+    "weak": 0,
+    "strong": 0
+   },
+   "bio": {
+    "name": "生物",
+    "items": 33,
+    "due": 33,
+    "weak": 0,
+    "strong": 0
+   },
+   "guowen": {
+    "name": "國文",
+    "items": 0,
+    "due": 0,
+    "weak": 0,
+    "strong": 0
+   }
+  },
+  "rule": "先回想再看答案，評「不會／模糊／會」。不會→明天；會→間隔 1/3/7/14/30/60 天。熟悉度：弱＝最近一次不會；強＝已連續答對到 30 天以上間隔；未複習＝還沒複習過。"
+ },
+ "cloudSync": {
+  "enabled": false,
+  "lastSyncAt": null
+ },
+ "studyPlan": {
+  "totalPapers": 127,
+  "deadline": "2027-02-26",
+  "daysLeft": 81,
+  "weeks": [
+   {
+    "week": 1,
+    "start": "2026-11-21",
+    "end": "2026-11-27",
+    "phase": "適應期",
+    "target": 6,
+    "actual": 0
+   },
+   {
+    "week": 2,
+    "start": "2026-11-28",
+    "end": "2026-12-04",
+    "phase": "適應期",
+    "target": 7,
+    "actual": 0
+   },
+   {
+    "week": 3,
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "phase": "建立知識庫",
+    "target": 9,
+    "actual": 1
+   },
+   {
+    "week": 4,
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "phase": "建立知識庫",
+    "target": 9,
+    "actual": null
+   },
+   {
+    "week": 5,
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "phase": "建立知識庫",
+    "target": 9,
+    "actual": null
+   },
+   {
+    "week": 6,
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "phase": "建立知識庫",
+    "target": 9,
+    "actual": null
+   },
+   {
+    "week": 7,
+    "start": "2027-01-02",
+    "end": "2027-01-08",
+    "phase": "加速期",
+    "target": 12,
+    "actual": null
+   },
+   {
+    "week": 8,
+    "start": "2027-01-09",
+    "end": "2027-01-15",
+    "phase": "加速期",
+    "target": 12,
+    "actual": null
+   },
+   {
+    "week": 9,
+    "start": "2027-01-16",
+    "end": "2027-01-22",
+    "phase": "加速期",
+    "target": 12,
+    "actual": null
+   },
+   {
+    "week": 10,
+    "start": "2027-01-23",
+    "end": "2027-01-29",
+    "phase": "加速期",
+    "target": 11,
+    "actual": null
+   },
+   {
+    "week": 11,
+    "start": "2027-01-30",
+    "end": "2027-02-05",
+    "phase": "加速期",
+    "target": 12,
+    "actual": null
+   },
+   {
+    "week": 12,
+    "start": "2027-02-06",
+    "end": "2027-02-12",
+    "phase": "加速期",
+    "target": 11,
+    "actual": null
+   },
+   {
+    "week": 13,
+    "start": "2027-02-13",
+    "end": "2027-02-19",
+    "phase": "整合期",
+    "target": 11,
+    "actual": null
+   },
+   {
+    "week": 14,
+    "start": "2027-02-20",
+    "end": "2027-02-26",
+    "phase": "整合期",
+    "target": 10,
+    "actual": null
+   }
+  ]
+ },
+ "paperProgress": {
+  "done": 1,
+  "left": 126,
+  "today": 0,
+  "needToday": 2,
+  "thisWeek": {
+   "week": 3,
+   "phase": "建立知識庫",
+   "start": "2026-12-05",
+   "end": "2026-12-11",
+   "target": 9,
+   "actual": 1,
+   "daysLeftInWeek": 5
+  },
+  "paceDiffPapers": -2.9,
+  "paceNote": "落後"
+ },
+ "paperInventory": {
+  "inProgress": [
+   {
+    "code": "E_115_CMU",
+    "label": "中國醫 115 英文",
+    "step": "已批次整理，待貼回完成",
+    "startedAt": "2026-12-04T08:14:35.883Z"
+   },
+   {
+    "code": "T_115_CMU",
+    "label": "中國醫 115 國文",
+    "step": "回想＋第二輪中",
+    "startedAt": "2026-12-04T08:14:43.841Z"
+   },
+   {
+    "code": "C_115_CMU",
+    "label": "中國醫 115 化學",
+    "step": "回想＋第二輪中",
+    "startedAt": "2026-12-04T08:14:47.675Z"
+   }
+  ],
+  "recentlyDone": [
+   {
+    "code": "B_115_CMU",
+    "label": "中國醫 115 生物",
+    "doneAt": "2026-12-05T11:42:07.774Z",
+    "wrongQuestions": 17,
+    "cards": 16,
+    "score": null
+   }
+  ],
+  "nextSuggested": {
+   "code": "T_115_ISU",
+   "label": "義守 115 國文"
+  },
+  "schoolOrder": [
+   "ISU",
+   "CMU",
+   "PMT",
+   "KMU",
+   "NSYSU",
+   "TCU",
+   "NCHU"
+  ]
+ },
+ "subjectProgress": {
+  "chem": {
+   "name": "化學",
+   "papersDone": 0,
+   "papersTotal": 31,
+   "wrongQuestions": 0,
+   "wrongToReview": 0,
+   "gaps": {
+    "忘記": 0,
+    "混淆": 0,
+    "沒學過": 0,
+    "粗心": 0
+   },
+   "cards": 0,
+   "cardsVerified": 0,
+   "accuracyPercent": null
+  },
+  "english": {
+   "name": "英文",
+   "papersDone": 0,
+   "papersTotal": 35,
+   "wrongQuestions": 0,
+   "wrongToReview": 0,
+   "gaps": {
+    "忘記": 0,
+    "混淆": 0,
+    "沒學過": 0,
+    "粗心": 0
+   },
+   "cards": 0,
+   "cardsVerified": 0,
+   "accuracyPercent": null
+  },
+  "bio": {
+   "name": "生物",
+   "papersDone": 1,
+   "papersTotal": 36,
+   "wrongQuestions": 17,
+   "wrongToReview": 17,
+   "gaps": {
+    "忘記": 13,
+    "混淆": 2,
+    "沒學過": 2,
+    "粗心": 0
+   },
+   "cards": 16,
+   "cardsVerified": 0,
+   "accuracyPercent": null
+  },
+  "guowen": {
+   "name": "國文",
+   "papersDone": 0,
+   "papersTotal": 25,
+   "wrongQuestions": 0,
+   "wrongToReview": 0,
+   "gaps": {
+    "忘記": 0,
+    "混淆": 0,
+    "沒學過": 0,
+    "粗心": 0
+   },
+   "cards": 0,
+   "cardsVerified": 0,
+   "accuracyPercent": null
+  }
+ },
+ "weakNodes": [
+  {
+   "kId": "BK-0206",
+   "subject": "bio",
+   "label": "糖質新生與 Cori 循環",
+   "wrong": 3,
+   "toReview": 3,
+   "cards": 3,
+   "verified": false
+  },
+  {
+   "kId": "BK-0203",
+   "subject": "bio",
+   "label": "電子傳遞鏈與化學滲透 ATP 合成",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-2305",
+   "subject": "bio",
+   "label": "蛋白質分選與囊泡運輸",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-0804",
+   "subject": "bio",
+   "label": "miRNA 與 siRNA 轉錄後調控",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-C1803",
+   "subject": "bio",
+   "label": "18.3 非編碼 RNA 參與基因表現控制",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-1401",
+   "subject": "bio",
+   "label": "腎元的過濾、再吸收、分泌",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-C4503",
+   "subject": "bio",
+   "label": "45.3 內分泌腺回應多種刺激以調節恆定、發育與行為",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-1201",
+   "subject": "bio",
+   "label": "動作電位各期的離子通道",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 2,
+   "verified": false
+  },
+  {
+   "kId": "BK-3303",
+   "subject": "bio",
+   "label": "遺傳漂變、基因流與天擇類型",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-C2303",
+   "subject": "bio",
+   "label": "23.3 天擇、遺傳漂變與基因流可改變族群等位基因頻率",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-C5005",
+   "subject": "bio",
+   "label": "50.5 蛋白質絲狀結構的交互作用是肌肉功能基礎",
+   "wrong": 2,
+   "toReview": 2,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-0201",
+   "subject": "bio",
+   "label": "糖解兩階段與 PFK-1 調控",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-0502",
+   "subject": "bio",
+   "label": "胰島素與升糖素作用對比",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-0104",
+   "subject": "bio",
+   "label": "異位調控與回饋抑制",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-0501",
+   "subject": "bio",
+   "label": "飽食、空腹、飢餓的代謝切換",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-0205",
+   "subject": "bio",
+   "label": "發酵的目的是再生 NAD⁺",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-C0902",
+   "subject": "bio",
+   "label": "9.2 糖解作用將葡萄糖氧化為丙酮酸",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-3201",
+   "subject": "bio",
+   "label": "光反應：光系統與電子流",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-3202",
+   "subject": "bio",
+   "label": "Calvin 循環",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  },
+  {
+   "kId": "BK-3203",
+   "subject": "bio",
+   "label": "C4、CAM 與光呼吸",
+   "wrong": 1,
+   "toReview": 1,
+   "cards": 1,
+   "verified": false
+  }
+ ],
+ "wrongQuestions": [
+  {
+   "id": "B_115_CMU_Q0001",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "1",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "糖解兩階段與 PFK-1 調控",
+    "糖質新生與 Cori 循環",
+    "胰島素與升糖素作用對比",
+    "異位調控與回饋抑制",
+    "電子傳遞鏈與化學滲透 ATP 合成"
+   ],
+   "stem": "在肝臟細胞中，當升糖素（Glucagon）濃度升高時，下列哪種異位調控分子會減少，進而抑制糖解作用並活化糖質新生？",
+   "note": "使用者明確表示矇對。需補肝臟升糖素／胰島素切換、PFK-2/FBPase-2、F-2,6-BP 與 F-1,6-BP 差異、異位調控、GLUT 分布，以及三大營養素與粒線體能量代謝。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0002",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "2",
+   "gap": "混淆",
+   "status": "待複習",
+   "knowledge": [
+    "糖質新生與 Cori 循環",
+    "飽食、空腹、飢餓的代謝切換",
+    "發酵的目的是再生 NAD⁺",
+    "9.2 糖解作用將葡萄糖氧化為丙酮酸"
+   ],
+   "stem": "下列何種酵素存在於肝臟內質網中，能讓肝臟將葡萄糖釋放至血液，但肌肉組織則缺乏此酵素？",
+   "note": "原始作答選 Hexokinase，官方答案為 Glucose-6-phosphatase。需釐清肝臟 ER 去磷酸化與葡萄糖輸出、肌肉缺乏此酵素的意義，並補 Cori cycle、糖解、乳酸代謝及酒精代謝。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0003",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "3",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "光反應：光系統與電子流",
+    "Calvin 循環",
+    "C4、CAM 與光呼吸",
+    "10.3 光反應將太陽能轉為 ATP 與 NADPH",
+    "10.4 卡爾文循環利用 ATP 與 NADPH 還原 CO₂ 形成醣",
+    "10.5 C₄ 與 CAM 等替代固碳機制適應炎熱乾燥環境"
+   ],
+   "stem": "在植物光反應中，電子傳遞鏈的最終電子受體是？",
+   "note": "原始作答選氧；官方答案為 NADP⁺。需區分水是電子來源、氧氣是水氧化後產物、NADP⁺ 是非循環電子流的最終電子受體，並補 PSI／PSII、光反應／Calvin cycle、C3／C4／CAM 與葉綠體構造。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0004",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "4",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "糖質新生與 Cori 循環",
+    "電子傳遞鏈與化學滲透 ATP 合成",
+    "轉胺作用與 PLP",
+    "生糖與生酮胺基酸"
+   ],
+   "stem": "關於糖質新生（Gluconeogenesis）的起始步驟，丙酮酸必須先進入粒線體轉化為哪種分子後，再轉為蘋果酸輸出至細胞質？",
+   "note": "截圖未顯示使用者選項；官方參考答案為 B。需補丙酮酸→OAA、OAA／malate 跨粒線體運輸、OAA 作為糖類／脂質／胺基酸代謝樞紐，以及 malate-aspartate 與 glycerol-3-phosphate shuttle。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0005",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "5",
+   "gap": "混淆",
+   "status": "待複習",
+   "knowledge": [
+    "原核與真核細胞比較",
+    "胞器功能與內膜系統",
+    "蛋白質分選與囊泡運輸",
+    "真核 RNA 加工：5′ 帽、poly-A 尾、剪接",
+    "miRNA 與 siRNA 轉錄後調控",
+    "18.3 非編碼 RNA 參與基因表現控制"
+   ],
+   "stem": "在真核細胞中，負責蛋白質初步醣基化（N-linked glycosylation）的場所是？",
+   "note": "原始作答選 Golgi，官方答案為 rER。需釐清 N-linked glycosylation 在粗糙內質網起始、後續由 Golgi 修飾，並補真核／原核差異、DNA 複製／轉錄／轉譯、RNA 加工及 miRNA／siRNA。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0006",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "6",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "r 與 K 選擇",
+    "初級與次級演替",
+    "53.4 生活史特徵是天擇的產物",
+    "54.3 干擾影響物種多樣性與群集組成"
+   ],
+   "stem": "在群落演替（Succession）中，先驅物種通常具有哪種特徵？",
+   "note": "官方參考答案 PDF 列 A；使用者題目平台截圖顯示 A、D 均給分，使用者選 D。A 選項後半「對後代照顧周全」與典型 r-selection 特徵不一致，保留此題答案來源差異，不將爭議選項敘述當成已確認概念。需補 r／K 選擇與群落演替。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0007",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "7",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "下視丘－腦下垂體軸與回饋",
+    "甲狀腺、腎上腺、胰島激素功能",
+    "腎元的過濾、再吸收、分泌",
+    "45.3 內分泌腺回應多種刺激以調節恆定、發育與行為"
+   ],
+   "stem": "高海拔訓練能增加運動表現，主因是甚麼？",
+   "note": "答對，但需補低氧感知、HIF、腎臟 EPO 與骨髓紅血球生成；並完整區分下視丘合成、腦下垂體後葉儲存／釋放的 ADH／oxytocin，以及前葉自行合成分泌的激素。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0008",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "8",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "化學突觸與神經傳遞物",
+    "交感與副交感作用及受體",
+    "動作電位各期的離子通道",
+    "48.4 神經元透過突觸與其他細胞溝通"
+   ],
+   "stem": "箭毒（Curare）是一種南美洲原住民塗在吹箭上的神經毒素，會導致獵物骨骼肌癱瘓甚至窒息死亡。箭毒最可能阻斷下列哪一種神經傳導物質的作用？",
+   "note": "答對。需補神經傳導物質分類與功能、神經肌肉接合處 Nm 型 nicotinic ACh receptor、Nn 與 muscarinic 受體的組織分布及蕈毒鹼相關藥理差異。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0009",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "9",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "發炎反應與細胞激素",
+    "先天屏障與吞噬細胞",
+    "T 細胞亞群功能",
+    "43.1 先天免疫依靠病原群體共通特徵進行辨識與反應",
+    "43.3 適應性免疫防禦體液與細胞中的感染"
+   ],
+   "stem": "阿斯匹靈（Aspirin）止痛消炎的原理是抑制了哪種酵素，減少前列腺素的合成？",
+   "note": "答對。需延伸 PLA2／COX／LOX 與花生四烯酸代謝、促發炎及抗發炎細胞激素來源、T cell 亞群功能，以及 CRP、ESR、PCT、白血球等臨床發炎指標的意義與限制。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0010",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "10",
+   "gap": "沒學過",
+   "status": "待複習",
+   "knowledge": [
+    "22.2 天擇與遺傳變異解釋生物適應及生命的統一與多樣性",
+    "遺傳漂變、基因流與天擇類型",
+    "54.1 種間交互作用可能有利、有害或沒有影響",
+    "23.3 天擇、遺傳漂變與基因流可改變族群等位基因頻率"
+   ],
+   "stem": "下列哪項交互作用被稱為共同演化（Coevolution）？",
+   "note": "原始作答選 D，官方答案為 A。使用者表示對共同演化沒有印象；需區分互相施加選擇壓力的共同演化，與單一物種適應環境，以及自然選擇、遺傳漂變、基因流動、突變等演化動力。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0011",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "11",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "遺傳漂變、基因流與天擇類型",
+    "23.3 天擇、遺傳漂變與基因流可改變族群等位基因頻率",
+    "Hardy–Weinberg 計算與五個假設"
+   ],
+   "stem": "所謂的「奠基者效應」（Founder effect）屬於演化動力中的",
+   "note": "截圖未顯示使用者選項；官方參考答案為 C。使用者表示遺傳漂變常考但已忘記，需比較奠基者效應、瓶頸效應、自然選擇、基因流動、突變及非隨機交配。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0012",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "12",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "細胞週期各期與檢查點",
+    "cyclin–CDK 調控",
+    "有絲分裂各期特徵",
+    "12.2 有絲分裂期與間期在細胞週期中交替",
+    "12.3 分子控制系統調節真核細胞週期"
+   ],
+   "stem": "在真核細胞的細胞週期調控中，細胞週期的推進仰賴一系列細胞週期蛋白（Cyclin）—細胞週期蛋白依賴性激酶（Cdk）複合體的時序性活化。利用同步化細胞觀察發現：當…",
+   "note": "答對，但使用者表示完全忘記。需補 G1／S／G2／M、Cyclin 濃度週期性變化、CDK 活化、MPF（Cyclin B–CDK1）、G2/M transition、核膜解體、染色體凝縮、紡錘體形成及 APC/C 後續調控。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0013",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "13",
+   "gap": "沒學過",
+   "status": "待複習",
+   "knowledge": [
+    "蛋白質結構層級與變性",
+    "6.4 內膜系統調節蛋白質運輸與代謝"
+   ],
+   "stem": "研究人員將培養的哺乳動物細胞短暫暴露於 42°C 的高溫環境中。隨後進行蛋白質分析，發現某種特定蛋白質的表現量急遽上升。這種蛋白質最可能的功能是什麼？",
+   "note": "答對；使用者知道 chaperone 可協助蛋白質摺疊，但不熟 Heat shock protein。需補 HSF1 熱休克反應、HSP70／HSP60／HSP90／small HSP 的分工，以及錯誤摺疊蛋白的處理。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0014",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "14",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "蛋白質分選與囊泡運輸",
+    "胞吞與胞吐",
+    "miRNA 與 siRNA 轉錄後調控",
+    "18.3 非編碼 RNA 參與基因表現控制"
+   ],
+   "stem": "在真核細胞中，除了傳統的囊泡運輸系統外，細胞亦可透過外泌體（Exosomes）進行長距離細胞間訊息傳遞。外泌體源自多囊內體（Multivesicular bod…",
+   "note": "答對。需釐清外泌體的內體／MVB／ILV 來源、MVB 走向細胞膜釋放或與溶體融合降解、與其他細胞訊息傳遞方式及其他 extracellular vesicles 的差異；外泌體不是溶體。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0015",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "15",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "視覺與聽覺受器機制",
+    "50.1 感覺受器轉換刺激能量並將訊號傳至中樞神經系統",
+    "50.2 聽覺與平衡的機械受器偵測流體移動或顆粒沉降",
+    "50.5 蛋白質絲狀結構的交互作用是肌肉功能基礎"
+   ],
+   "stem": "Piezo1 為一種對機械力敏感的跨膜蛋白，當細胞膜變形時會開啟並引發離子流動。動物在缺失此蛋白後，出現觸覺與本體感覺異常。Piezo1 的主要生理功能為何？",
+   "note": "答對。需補 Piezo1／Piezo2、五感感覺轉導、皮膚機械受器的深度與適應特性、本體感覺，以及感覺訊號上行路徑；題幹指 Piezo1，複習時需另辨 Piezo2 的體感角色。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0016",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "16",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "血鈣調節：PTH、降鈣素、維生素 D",
+    "腎元的過濾、再吸收、分泌",
+    "ADH、醛固酮、RAAS、ANP",
+    "45.3 內分泌腺回應多種刺激以調節恆定、發育與行為"
+   ],
+   "stem": "維持血液中鈣離子濃度的恆定對於神經傳導和肌肉收縮至關重要。當血鈣濃度過低時，副甲狀腺素會分泌並協同哪一種維生素的活性形式來提高血鈣？",
+   "note": "答對。需補皮膚 UVB、肝臟 CYP2R1、腎臟 CYP27B1 的維生素 D 活化路徑，以及 PTH、FGF23、CYP24A1 對鈣磷恆定的調控。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_Q0017",
+   "subject": "bio",
+   "paper": "中國醫 115 生物",
+   "number": "17",
+   "gap": "忘記",
+   "status": "待複習",
+   "knowledge": [
+    "肌肉收縮：滑動絲與 Ca²⁺ 角色",
+    "50.5 蛋白質絲狀結構的交互作用是肌肉功能基礎",
+    "50.6 骨骼系統將肌肉收縮轉換為運動",
+    "動作電位各期的離子通道"
+   ],
+   "stem": "在骨骼肌收縮過程中，肌動蛋白（Actin）與肌球蛋白（Myosin）的交互作用受調控蛋白控制。在靜止狀態下，肌球蛋白結合位點被遮蔽；當肌漿網釋放鈣離子（Ca²⁺…",
+   "note": "答對；目前只提出 Ca²⁺→Troponin→Tropomyosin 的回想提示，完整教學尚未完成。需補肌肉微觀層級、肌節 Z line／A band／I band／H zone／M line、交叉橋循環、ATP 角色與收縮舒張時各區變化。",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  }
+ ],
+ "knowledgeCards": [
+  {
+   "id": "B_115_CMU_c1",
+   "subject": "bio",
+   "title": "肝臟糖解與糖質新生：F-2,6-BP、F-1,6-BP 與 GLUT",
+   "question": "升糖素與胰島素如何透過 F-2,6-BP 切換肝臟糖解與糖質新生？F-1,6-BP 又是什麼？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "異位調控與回饋抑制",
+    "糖解兩階段與 PFK-1 調控",
+    "糖質新生與 Cori 循環",
+    "胰島素與升糖素作用對比"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c2",
+   "subject": "bio",
+   "title": "G6Pase、Cori cycle 與乳酸／酒精代謝",
+   "question": "為什麼肝臟能把葡萄糖釋放到血液，骨骼肌卻不能？乳酸如何經 Cori cycle 回收？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "糖質新生與 Cori 循環",
+    "發酵的目的是再生 NAD⁺",
+    "9.2 糖解作用將葡萄糖氧化為丙酮酸",
+    "飽食、空腹、飢餓的代謝切換"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c3",
+   "subject": "bio",
+   "title": "光合作用電子流、PSI／PSII 與 C3／C4／CAM",
+   "question": "非循環光合電子流從哪裡取得電子、最後交給誰？PSI、PSII 各做什麼？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "光反應：光系統與電子流",
+    "Calvin 循環",
+    "C4、CAM 與光呼吸",
+    "10.3 光反應將太陽能轉為 ATP 與 NADPH",
+    "10.4 卡爾文循環利用 ATP 與 NADPH 還原 CO₂ 形成醣",
+    "10.5 C₄ 與 CAM 等替代固碳機制適應炎熱乾燥環境"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c4",
+   "subject": "bio",
+   "title": "OAA 代謝樞紐與粒線體 NADH shuttle",
+   "question": "為什麼 OAA 是代謝樞紐？OAA 與 NADH 如何跨越粒線體內膜相關路徑？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "糖質新生與 Cori 循環",
+    "電子傳遞鏈與化學滲透 ATP 合成",
+    "轉胺作用與 PLP",
+    "生糖與生酮胺基酸"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c5",
+   "subject": "bio",
+   "title": "真核／原核資訊流、N-linked glycosylation 與 RNAi",
+   "question": "真核與原核的複製、轉錄、轉譯位置有何差異？miRNA 和 siRNA 如何抑制基因表現？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "原核與真核細胞比較",
+    "胞器功能與內膜系統",
+    "蛋白質分選與囊泡運輸",
+    "原核與真核 DNA 複製差異",
+    "真核 RNA 加工：5′ 帽、poly-A 尾、剪接",
+    "miRNA 與 siRNA 轉錄後調控",
+    "18.3 非編碼 RNA 參與基因表現控制"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c6",
+   "subject": "bio",
+   "title": "r／K 選擇與群落演替",
+   "question": "r-selection 與 K-selection 在繁殖、親代照顧、競爭能力及環境上的典型差異是什麼？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "r 與 K 選擇",
+    "初級與次級演替",
+    "53.4 生活史特徵是天擇的產物",
+    "54.3 干擾影響物種多樣性與群集組成"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c7",
+   "subject": "bio",
+   "title": "低氧—HIF—EPO 與下視丘／腦下垂體",
+   "question": "高海拔缺氧如何增加紅血球？腦下垂體前葉與後葉的激素來源有何不同？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "下視丘－腦下垂體軸與回饋",
+    "甲狀腺、腎上腺、胰島激素功能",
+    "腎元的過濾、再吸收、分泌",
+    "45.3 內分泌腺回應多種刺激以調節恆定、發育與行為"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c8",
+   "subject": "bio",
+   "title": "神經傳導物質與乙醯膽鹼受體",
+   "question": "Curare 為什麼會造成骨骼肌癱瘓？Nicotinic 與 muscarinic ACh receptor 有何不同？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "化學突觸與神經傳遞物",
+    "交感與副交感作用及受體",
+    "動作電位各期的離子通道",
+    "48.4 神經元透過突觸與其他細胞溝通"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c9",
+   "subject": "bio",
+   "title": "花生四烯酸、細胞激素與臨床發炎指標",
+   "question": "PLA2、COX、LOX 分別在花生四烯酸路徑做什麼？常見促／抗發炎 cytokines 與臨床指標有哪些？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "發炎反應與細胞激素",
+    "先天屏障與吞噬細胞",
+    "T 細胞亞群功能",
+    "43.1 先天免疫依靠病原群體共通特徵進行辨識與反應",
+    "43.3 適應性免疫防禦體液與細胞中的感染"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c10",
+   "subject": "bio",
+   "title": "共同演化與演化動力：遺傳漂變、奠基者效應",
+   "question": "共同演化與單一物種適應有何不同？奠基者效應、瓶頸效應、自然選擇與基因流動如何區分？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "遺傳漂變、基因流與天擇類型",
+    "23.3 天擇、遺傳漂變與基因流可改變族群等位基因頻率",
+    "22.2 天擇與遺傳變異解釋生物適應及生命的統一與多樣性",
+    "54.1 種間交互作用可能有利、有害或沒有影響",
+    "種間關係與生態棲位"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c11",
+   "subject": "bio",
+   "title": "Cyclin–CDK 與 MPF 細胞週期控制",
+   "question": "MPF 是什麼複合體？Cyclin 與 CDK 的濃度／活性如何控制 G2 進入 M 期？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "細胞週期各期與檢查點",
+    "cyclin–CDK 調控",
+    "有絲分裂各期特徵",
+    "12.2 有絲分裂期與間期在細胞週期中交替",
+    "12.3 分子控制系統調節真核細胞週期"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c12",
+   "subject": "bio",
+   "title": "Heat shock response 與熱休克蛋白 HSP",
+   "question": "細胞遭遇高溫時，HSF1 與 HSP 如何協助處理變性蛋白質？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "蛋白質結構層級與變性",
+    "6.4 內膜系統調節蛋白質運輸與代謝"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c13",
+   "subject": "bio",
+   "title": "外泌體、MVB 與細胞間訊息傳遞",
+   "question": "外泌體如何由 MVB 形成？它和溶體、一般細胞訊息傳遞有何不同？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "蛋白質分選與囊泡運輸",
+    "胞吞與胞吐",
+    "miRNA 與 siRNA 轉錄後調控",
+    "18.3 非編碼 RNA 參與基因表現控制"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c14",
+   "subject": "bio",
+   "title": "五感轉導、Piezo 與皮膚體感受器",
+   "question": "Piezo 通道如何將機械力轉成訊號？常見皮膚機械受器如何依刺激型態區分？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "50.1 感覺受器轉換刺激能量並將訊號傳至中樞神經系統",
+    "50.2 聽覺與平衡的機械受器偵測流體移動或顆粒沉降",
+    "50.3 動物多樣的視覺受器依賴吸光色素",
+    "50.4 味覺與嗅覺仰賴相似類型的感覺受器",
+    "視覺與聽覺受器機制",
+    "化學突觸與神經傳遞物"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c15",
+   "subject": "bio",
+   "title": "維生素 D 活化與鈣磷恆定",
+   "question": "皮膚、肝臟、腎臟如何依序活化維生素 D？PTH 與 FGF23 如何調節？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "血鈣調節：PTH、降鈣素、維生素 D",
+    "腎元的過濾、再吸收、分泌",
+    "ADH、醛固酮、RAAS、ANP",
+    "45.3 內分泌腺回應多種刺激以調節恆定、發育與行為"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  },
+  {
+   "id": "B_115_CMU_c16",
+   "subject": "bio",
+   "title": "骨骼肌肌節結構與滑動肌絲機制",
+   "question": "Ca²⁺ 如何啟動骨骼肌收縮？肌節收縮時 Z 線、A band、I band、H zone 如何變化？",
+   "status": "學習中",
+   "source": "中國醫 115 生物",
+   "knowledge": [
+    "肌肉收縮：滑動絲與 Ca²⁺ 角色",
+    "50.5 蛋白質絲狀結構的交互作用是肌肉功能基礎",
+    "50.6 骨骼系統將肌肉收縮轉換為運動",
+    "動作電位各期的離子通道"
+   ],
+   "createdAt": "2026-12-05",
+   "familiarity": "未複習",
+   "nextReview": "2026-12-06",
+   "reviewCount": 0,
+   "lastReviews": []
+  }
+ ],
+ "dailyProgress": [
+  {
+   "date": "2026-11-24",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-25",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-26",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-27",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-28",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-29",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-11-30",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-01",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-02",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-03",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-04",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-05",
+   "papersDone": 1,
+   "wrongQuestionsAdded": 17,
+   "cardsAdded": 16
+  },
+  {
+   "date": "2026-12-06",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  },
+  {
+   "date": "2026-12-07",
+   "papersDone": 0,
+   "wrongQuestionsAdded": 0,
+   "cardsAdded": 0
+  }
+ ],
+ "knowledgeCardIndex": {
+  "total": 16,
+  "verified": 0,
+  "learning": 16,
+  "words": 0,
+  "weakWords": 0
+ },
+ "recentScores": []
+}
